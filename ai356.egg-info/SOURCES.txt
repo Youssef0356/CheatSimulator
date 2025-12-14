@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+setup.py
+ai356/__init__.py
+ai356/main.py
+ai356.egg-info/PKG-INFO
+ai356.egg-info/SOURCES.txt
+ai356.egg-info/dependency_links.txt
+ai356.egg-info/entry_points.txt
+ai356.egg-info/requires.txt
+ai356.egg-info/top_level.txt

@@ -1,0 +1,39 @@
+Metadata-Version: 2.1
+Name: ai356
+Version: 0.1.0
+Summary: An AI bot that answers C programming questions in French.
+Home-page: UNKNOWN
+Author: Your Name
+License: UNKNOWN
+Platform: UNKNOWN
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+
+# C-Gemini AI Bot
+
+Un assistant IA qui répond à vos questions de programmation C directement en code, sans commentaires, et en français.
+
+## Installation
+
+```bash
+pip install cgemini
+```
+
+## Configuration
+
+Vous devez définir votre clé API Gemini comme variable d'environnement :
+
+```bash
+export GEMINI_API_KEY='votre_cle_api_ici'
+```
+
+## Utilisation
+
+```bash
+cgemini "écris une fonction pour inverser une chaîne"
+```
+
+

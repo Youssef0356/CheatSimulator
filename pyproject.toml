@@ -1,0 +1,24 @@
+[project]
+name = "ai356"
+version = "0.1.0"
+description = "An AI bot that answers C programming questions in French."
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "openai",
+    "pyperclip"
+]
+
+[project.scripts]
+ai356 = "ai356.main:main"
+
+[project.urls]
+"Homepage" = "https://github.com/example/ai356"
+
+[tool.setuptools]
+packages = ["ai356"]
